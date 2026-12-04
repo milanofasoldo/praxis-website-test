@@ -1,0 +1,46 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "Hausarztpraxis Nethe Fasold Welsch – Test der neuen Website",
+    "author": "milanofasoldo"
+  },
+  "landingPage": "/",
+  "login": true,
+  "steps": [
+    {
+      "step": "setSiteLanguage",
+      "language": "de_DE"
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/milanofasoldo/praxis-website-test/main/praxis-anfragen.zip"
+      },
+      "options": { "activate": true }
+    },
+    {
+      "step": "installPlugin",
+      "pluginData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/milanofasoldo/praxis-website-test/main/praxis-weihnachten.zip"
+      },
+      "options": { "activate": true }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://raw.githubusercontent.com/milanofasoldo/praxis-website-test/main/praxis-nfw.zip"
+      },
+      "options": { "activate": true }
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "Hausarztpraxis Nethe Fasold Welsch (Test)",
+        "blog_public": 0
+      }
+    }
+  ]
+}
